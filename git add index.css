@@ -1,0 +1,13 @@
+[1mdiff --git a/index.css b/index.css[m
+[1mindex 462060a..c3cb0e4 100644[m
+[1m--- a/index.css[m
+[1m+++ b/index.css[m
+[36m@@ -6,7 +6,7 @@[m [mbody {[m
+ .card {[m
+   max-width: 400px;[m
+   margin: 60px auto;[m
+[31m-  padding: 16px;[m
+[32m+[m[32m  padding: 24px;[m
+   background-color: white;[m
+   border: 1px solid silver;[m
+   border-radius: 12px;[m
